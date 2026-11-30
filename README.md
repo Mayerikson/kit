@@ -19,6 +19,7 @@ Estrutura para iniciar, manter e retomar projetos de software em qualquer reposi
 | [Método de trabalho](docs/METODO.md) | Especificação proporcional, bounded efficiency e explain observability. |
 | [Decisões](docs/DECISOES.md) | Modelo de ADR e comparação com uma execução de referência. |
 | [Projetos de referência](docs/PROJETOS.md) | Aplicações no Biblr, Fitness-Manager, Digisystem Jobs Engine e CR Limpezas. |
+| [Revisor](agents/revisor.md) | Revisão do diff com veredito e evidência, sem editar. |
 | [Revisor de segurança](agents/security-agent.md) | Instruções portáteis para revisão defensiva com dados fictícios. |
 
 O [revisor de segurança](agents/security-agent.md) pode ser chamado explicitamente em uma sessão com acesso ao repositório. Em ferramentas com delegação, passe a ele o escopo e as evidências necessárias.
