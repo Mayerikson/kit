@@ -11,8 +11,19 @@
 
 - Comece pelas verificações de maior impacto dentro da tarefa. Antes de repetir uma falha, identifique o que mudou e por que a nova tentativa pode produzir evidência diferente.
 - Execute os testes aplicáveis. Use fixtures e bases temporárias para operações que gravam, restauram ou enviam dados. Para simular integrações, use os mecanismos já disponíveis no projeto.
+- Antes do commit ou merge de uma mudança relevante, use o [revisor](agents/revisor.md).
 - Em alterações de autenticação, permissões, credenciais, backup ou dados pessoais, solicite uma revisão defensiva com [security-agent.md](agents/security-agent.md).
 - Separe resultado observado de estimativa ou hipótese. Use o [método de trabalho](docs/METODO.md) para status e evidências.
+
+## Limites das ações
+
+| Tipo de ação | Exemplos | Tratamento |
+| --- | --- | --- |
+| Livre | Ler código, ver o diff, rodar testes isolados | Pode executar. |
+| Com confirmação | Commit, push, publicar, enviar mensagem, gravar em sistema externo | Peça aprovação antes. |
+| Proibida | Expor credenciais, apagar dados sem recuperação, reescrever o histórico compartilhado | Não execute. |
+
+Ajuste a tabela a cada projeto. Uma regra escrita pode ser esquecida: o que não pode acontecer deve ser bloqueado pela ferramenta ou pelo ambiente (permissões do banco, proteção de branch, configuração do agente). Filtro de texto sobre comandos é apenas uma camada adicional.
 
 ## Entregar e retomar
 
