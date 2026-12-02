@@ -1,0 +1,33 @@
+{
+  "policy_version": "1",
+  "profile": "local-development",
+  "limits": {
+    "max_wall_seconds": 300,
+    "max_tool_calls": 10,
+    "max_tokens": 20000,
+    "max_cost_usd": 1.0,
+    "max_retries": 2,
+    "max_subagents": 3,
+    "max_parallel_tasks": 2,
+    "max_input_bytes": 1048576,
+    "max_output_bytes": 1048576
+  },
+  "stop_conditions": [
+    "wall_time_exceeded",
+    "tool_call_limit_reached",
+    "token_budget_exceeded",
+    "cost_budget_exceeded",
+    "retry_limit_reached",
+    "validation_failed",
+    "permission_denied"
+  ],
+  "observability": {
+    "record_run_id": true,
+    "record_status": true,
+    "record_reason_code": true,
+    "record_duration_ms": true,
+    "record_cost_as_estimated_when_unconfirmed": true,
+    "store_private_chain_of_thought": false,
+    "store_raw_sensitive_payloads": false
+  }
+}
